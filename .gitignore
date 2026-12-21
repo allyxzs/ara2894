@@ -1,0 +1,20 @@
+# Local-first ARA 2894 — Heritage Guide · Old Photography
+.DS_Store
+Thumbs.db
+*.local
+.env
+.env.*
+!.env.example
+node_modules/
+coverage/
+dist/
+build/
+.cache/
+*.log
+*.tmp
+*.swp
+.vscode/
+.idea/
+# Private tour notes and community contributions stay local
+private/
+tour.local.md
